@@ -11,7 +11,7 @@ jobs:
       - name: actions
         uses: actions/checkout@v4
       - name: compile
-        run: |
+        run:
           gcc src/main.c -o program 
           ./program
   frontend:
@@ -20,6 +20,6 @@ jobs:
       - name: actions
         uses: actions/checkout@v4
       - name: compile
-        run: |
+        run:
           gcc src/main.c -o program 
           ./program
