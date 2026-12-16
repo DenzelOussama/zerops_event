@@ -1,0 +1,23 @@
+name : checkout
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  checkout: 
+    runs-on : ubuntu-latest
+    steps:
+      - name: actions
+        uses: actions/checkout@v4
+      - name: gcc_version
+        run: gcc --version
+      - name: where_am_i 
+        run: pwd
+      - name: list_all 
+        run: ls -la
+      - name: compile 
+        run: gcc src/main.c -o program
+      - name: run 
+        run: ./program
