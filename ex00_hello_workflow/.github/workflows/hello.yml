@@ -9,7 +9,9 @@ jobs:
   hello: 
     runs-on : ubuntu-latest
     steps:
-      - name: compile
+      - name: actions
         uses: actions/checkout@v4
+      - name: compile
         run: gcc src/main.c -o program
+      - name: run 
         run: ./program
