@@ -9,6 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     -steps:
       -name: compile
+      uses: actions/checkout@v4
       run: |
         gcc src/main.c -o program 
         ./program
@@ -16,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     -steps:
       -name: compile
+      uses: actions/checkout@v4
       run: |
         gcc src/smain.c -o program 
         ./program
