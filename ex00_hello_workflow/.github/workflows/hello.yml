@@ -8,8 +8,8 @@ on:
 jobs:
   hello: 
     runs-on : ubuntu-latest
-  steps:
-    - name: compile
-      uses: actions/checkout@v4
-      run: gcc src/main.c -o program
-      run: ./program
+    steps:
+      - name: compile
+        uses: actions/checkout@v4
+        run: gcc src/main.c -o program
+        run: ./program
