@@ -1,4 +1,4 @@
-name : worfklow
+name : multi_step
 
 on:
   push:
